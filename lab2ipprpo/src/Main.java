@@ -7,6 +7,10 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
 
         System.out.print("Введите число: ");
+        if (!scanner.hasNextInt()) {
+            System.out.println("Ошибка: введено не целое число!");
+            return;
+        }
         int n = scanner.nextInt();
 
         if (n % 2 == 0) {
