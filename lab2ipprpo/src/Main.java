@@ -1,8 +1,18 @@
+package com.example;
+
+import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello world!");
-    }{
-        System.out.println("Привет, мир!, Hello Vitaly!");
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Введите число: ");
+        int n = scanner.nextInt();
+
+        if (n % 2 == 0) {
+            System.out.println("чётное");
+        } else {
+            System.out.println("нечётное");
+        }
     }
-    
 }
