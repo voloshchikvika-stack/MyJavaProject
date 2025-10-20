@@ -18,11 +18,12 @@ public class Main {
 
         int n = scanner.nextInt();
 
-        if (n % 2 != 0) {
+        if (n % 2 == 0) {
             System.out.println("чётное");
         } else {
             System.out.println("нечётное");
         }
+
 
         System.out.println("Программа завершена.");
 
